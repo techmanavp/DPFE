@@ -1,0 +1,51 @@
+{
+  "records_before_cleaning": {
+    "users": 200,
+    "sales": 1000,
+    "products": 50,
+    "merged_transactions": 1000
+  },
+  "records_after_cleaning": {
+    "users": 200,
+    "sales": 1000,
+    "products": 50,
+    "final_dataset_rows": 947
+  },
+  "rows_removed_as_outliers": 53,
+  "original_columns_retained": 14,
+  "features_created": 94,
+  "final_columns": 108,
+  "missing_before": {
+    "users": 0,
+    "sales": 0,
+    "products": 0,
+    "total": 0
+  },
+  "missing_after": {
+    "final_dataset": 0
+  },
+  "outliers_before_IQR": {
+    "amount": 53,
+    "age": 2,
+    "price": 0,
+    "stock": 0
+  },
+  "outliers_before_Zscore": {
+    "amount": 15,
+    "age": 0,
+    "price": 0,
+    "stock": 0
+  },
+  "outliers_after_IQR": {
+    "amount": 13,
+    "age": 0,
+    "price": 0,
+    "stock": 0
+  },
+  "outliers_after_Zscore": {
+    "amount": 0,
+    "age": 0,
+    "price": 0,
+    "stock": 0
+  }
+}
